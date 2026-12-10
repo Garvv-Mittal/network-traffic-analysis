@@ -1,0 +1,10 @@
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.keylog
+*.key
+*.pem
+.env
+private/
